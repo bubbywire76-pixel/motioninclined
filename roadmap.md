@@ -11,6 +11,13 @@
 - [x] Add **CULTURE OF AMBITION ZIP JACKET** as an independent limited-quantity product at ₦150,000 with its own gallery, sizing, product page, and Add to Motion flow.
 - Preserve the existing Motion Inclined layout, navigation, typography, color system, cart, checkout, and existing catalog.
 
+## Shopify bank-transfer orders and customer accounts
+
+- [ ] Repair the broken checkout screen and restore the existing payment/review flows.
+- [ ] Create a real Shopify order for each bank-transfer submission, keep it pending until an administrator verifies payment, then synchronize the paid status.
+- [ ] Make MOTION SIGNATURE DENIM available for checkout at ₦150,000 and include it in Shopify orders.
+- [ ] Add optional customer email/password sign-up, sign-in, and password recovery without storing extra profile fields.
+
 ## Nigerian checkout
 
 - [ ] Enable direct Moniepoint bank-transfer checkout with server-priced orders, unique narration, copy action, pending-only confirmation, and end-to-end verification.
